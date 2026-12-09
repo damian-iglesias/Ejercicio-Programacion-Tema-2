@@ -1,9 +1,6 @@
 # BC2 - Programación Orientada a Objetos (POO)
 
 Ejercicios prácticos de **Programación Orientada a Objetos** del módulo DAM (Desarrollo de Aplicaciones Multiplataforma).
-
-> Enunciados extraídos del material *BC2 - Programación Orientada a Objetos (POO) (Ejercicios)*, de **Francisco Javier González Brime**, publicado bajo licencia [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/).
-
 ---
 
 ## Índice
