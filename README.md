@@ -47,6 +47,11 @@ Crea la clase `Pelicula` con los atributos privados `titulo`, `director` y `dura
 
 **Clase de prueba:** `TestPelicula`. Crea una película, muéstrala, modifica sus atributos y comprueba que un valor inválido lanza la excepción (captúrala con `try-catch` y muestra el mensaje).
 
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 1](capturas/ejercicio1.png)
+
 ---
 
 ## Ejercicio 2 – CuentaBancaria
@@ -61,6 +66,11 @@ Crea la clase `CuentaBancaria` con los atributos privados `titular` y `saldo`.
 
 **Clase de prueba:** `TestCuentaBancaria`. Incluye un retiro mayor que el saldo y un ingreso negativo, y muestra el saldo final.
 
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 2](capturas/ejercicio2.png)
+
 ---
 
 ## Ejercicio 3 – Automovil
@@ -72,6 +82,11 @@ Crea la clase `Automovil` con los atributos privados `marca`, `modelo` y `anio`.
 - `setAnio` rechaza años menores que `ANIO_PRIMER_AUTOMOVIL`. `marca` y `modelo` no pueden estar vacíos.
 
 **Clase de prueba:** `TestAutomovil`. Prueba un año de 1850 y comprueba que se rechaza. Muestra también la constante usándola sin crear ningún objeto (`Automovil.ANIO_PRIMER_AUTOMOVIL`).
+
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 3](capturas/ejercicio3.png)
 
 ---
 
@@ -85,6 +100,11 @@ Crea la clase `Estudiante` con los atributos privados `nombre`, `edad` y `nota`.
 
 **Clase de prueba:** `TestEstudiante`. Prueba las notas 0, 10, -1 y 10.5. Crea tres estudiantes válidos, intenta crear uno con la nota -1 y muestra el total: debe ser 3.
 
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 4](capturas/ejercicio4.png)
+
 ---
 
 ## Ejercicio 5 – Profesor
@@ -95,6 +115,11 @@ Crea la clase `Profesor` con los atributos privados `nombre`, `salario` y `depar
 - El salario no puede ser negativo (el 0 sí es válido). `nombre` y `departamento` no pueden estar vacíos.
 
 **Clase de prueba:** `TestProfesor`. Prueba también cambiar el salario a un valor negativo y a 0.
+
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 5](capturas/ejercicio5.png)
 
 ---
 
@@ -114,6 +139,11 @@ Crea la clase `Caja` con un atributo privado `contenido` (`String`), constructor
 - Declara `Caja c = null;`, llama a `c.getContenido()` y captura la excepción que se produce.
 - Añade un comentario que explique por qué `reasignar` no afecta a la variable original aunque `modificar` sí.
 
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 6](capturas/ejercicio6.png)
+
 ---
 
 ## Ejercicio 7 – Sobrecarga de métodos
@@ -128,6 +158,11 @@ Crea la clase `Impresora` con cuatro métodos sobrecargados llamados `imprimir`:
 **Clase de prueba:** `TestImpresora`. Llama a cada versión.
 
 Después añade temporalmente `String imprimir(int numero)` (mismo parámetro que la primera, distinto tipo de retorno), anota en un comentario el error de compilación que aparece y explica por qué el tipo de retorno no basta para distinguir métodos. Borra esa línea.
+
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 7](capturas/ejercicio7.png)
 
 ---
 
@@ -154,6 +189,11 @@ Crea la clase `Libro` con los atributos `titulo`, `autor` y `anio`.
 
 **Importante:** Añade comentarios en el código para explicar las diferencias entre `==` y `equals()`, explicando también la utilidad de `hashCode()`.
 
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 8](capturas/ejercicio8.png)
+
 ---
 
 ## Ejercicio 9 – Clases internas y anidadas
@@ -164,6 +204,11 @@ Crea la clase `Casa` con el atributo privado `direccion`.
 - Clase anidada estática pública `Constructora`, con `nombre`.
 - En `Main`, crea una habitación con `casa.new Habitacion("Salón")` y una constructora con `new Casa.Constructora("Obras Sur")`, esta última sin crear ninguna casa.
 - Anota en un comentario por qué `Habitacion` puede leer `direccion` aunque sea privada y por qué `Constructora` no necesita una casa.
+
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 9](capturas/ejercicio9.png)
 
 ---
 
@@ -182,6 +227,11 @@ Crea además la clase `Monitor` con un único constructor `Monitor(int pulgadas)
 
 **Clase de prueba:** `Main`. Crea un ordenador con cada constructor y muéstralos.
 
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 10](capturas/ejercicio10.png)
+
 ---
 
 ## Ejercicio 11 – Vehiculo, Coche y Moto
@@ -196,6 +246,11 @@ Crea la clase `Vehiculo` con los atributos `marca`, `modelo` y `anio` declarados
 
 **Clase de prueba:** `TestVehiculo`. Crea un coche y una moto y muestra ambos.
 
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 11](capturas/ejercicio11.png)
+
 ---
 
 ## Ejercicio 12 – Empleado, Gerente y Desarrollador
@@ -207,6 +262,11 @@ Crea la clase `Empleado` con los atributos privados `nombre`, `salario` y `depar
 - Cada clase tiene su `mostrarInformacion()`, y las subclases llaman a la de `Empleado` con `super`.
 
 **Clase de prueba:** `TestEmpleado`. Anota en un comentario qué cambiaría en `Gerente` si los atributos de `Empleado` fueran `protected` en lugar de `private`.
+
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 12](capturas/ejercicio12.png)
 
 ---
 
@@ -229,6 +289,11 @@ Implementa después las dos composiciones siguientes:
 
 **Clase de prueba:** `Main`, con una bicicleta y una biblioteca a la que se intenta añadir un sexto libro.
 
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 13](capturas/ejercicio13.png)
+
 ---
 
 ## Ejercicio 14 – Producto, Electronico y Alimento
@@ -242,6 +307,11 @@ Crea la clase `Producto` con los atributos `nombre`, `precio` y `cantidad`, y un
 **Pista de API:** `LocalDate.of(2026, 12, 31)` crea una fecha.
 
 **Clase de prueba:** `TestProducto`. Crea un electrónico y un alimento, y comprueba que un precio negativo se rechaza.
+
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 14](capturas/ejercicio14.png)
 
 ---
 
@@ -262,6 +332,11 @@ Crea la clase `Cuenta` con los atributos `numeroCuenta`, `saldo` y `titular`, un
 | Esa misma cuenta, retirar 400 más se rechaza (llegaría a -600) | Rechazado |
 | `Cuenta` con saldo 100, retirar 150 | `IllegalArgumentException` |
 
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 15](capturas/ejercicio15.png)
+
 ---
 
 ## Ejercicio 16 – Instrumento y polimorfismo
@@ -278,6 +353,11 @@ Crea la clase `Instrumento` con el atributo `nombre`, un constructor y el métod
 
 **Clase de prueba:** `TestInstrumento`.
 
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 16](capturas/ejercicio16.png)
+
 ---
 
 ## Ejercicio 17 – Suscripcion abstracta
@@ -290,6 +370,11 @@ Crea la clase abstracta `Suscripcion` con el atributo `nombreUsuario`, un constr
 - En `Main`, intenta escribir `new Suscripcion("x")`, anota el error de compilación y borra la línea.
 
 **Clase de prueba:** `MainSuscripcion`, con un array `Suscripcion[]` y un bucle que muestre el usuario y la cuota de cada una, y al final la suma de todas las cuotas.
+
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 17](capturas/ejercicio17.png)
 
 ---
 
@@ -307,6 +392,11 @@ Crea la interfaz `Volador` con estos miembros:
 
 **Clase de prueba:** `MainVolador`, con un array `Volador[]`. Para cada elemento llama a `despegar()`, `volar()` y `aterrizar()`. Muestra además `Volador.descripcion()` y la constante.
 
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 18](capturas/ejercicio18.png)
+
 ---
 
 ## Ejercicio 19 – Comparable
@@ -319,6 +409,11 @@ Crea la clase `Corredor` con `nombre` y `tiempoSegundos` (tipo `double`), que im
 - En `MainComparable`, crea un array de 5 corredores, ordénalo con `Arrays.sort` y muéstralo con `Arrays.toString`.
 - Cambia `compareTo` para ordenar de mayor a menor tiempo y comprueba el resultado.
 - Cambia `compareTo` para ordenar alfabéticamente por nombre (usa el `compareTo` de `String`) y comprueba el resultado.
+
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 19](capturas/ejercicio19.png)
 
 ---
 
@@ -337,6 +432,11 @@ Crea un proyecto `InterfacesExtendidas`.
 - La clase `Telefono` implementa las dos y resuelve el conflicto sobrescribiendo `conectar()`.
 - Desde `Telefono`, llama a la versión de `Wifi` con `Wifi.super.conectar()` y muestra después un mensaje propio.
 - Anota qué error da el compilador si quitas la sobrescritura de `Telefono`.
+
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 20](capturas/ejercicio20.png)
 
 ---
 
@@ -360,6 +460,11 @@ Crea la clase abstracta `Deportista` con el atributo `nombre`, un constructor y 
 |---|---|---|
 | Futbolista | Lucía, 12 goles | `Lucía;36.0` |
 | Ciclista | Pablo, 250.0 km | `Pablo;25.0` |
+
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 21](capturas/ejercicio21.png)
 
 ---
 
@@ -398,6 +503,11 @@ Utiliza el número introducido como índice de un array de cinco posiciones.
 - Invierte el orden de los bloques y comprueba que compila.
 - Explica en un comentario por qué las excepciones específicas deben ir antes que las generales.
 
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 22](capturas/ejercicio22.png)
+
 ---
 
 ## Ejercicio 23 – Calculadora y OperacionNoValidaException
@@ -414,6 +524,11 @@ Crea la excepción `OperacionNoValidaException`, comprobada (hereda de `Exceptio
 - ¿Por qué el compilador obliga a capturarla o declararla?
 - ¿Por qué no hace falta declarar `ArithmeticException` con `throws`?
 - ¿Qué diferencia hay entre `throw` y `throws`?
+
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 23](capturas/ejercicio23.png)
 
 ---
 
@@ -438,6 +553,11 @@ Anota en comentarios las respuestas a estas preguntas:
 - ¿Qué diferencia hay con `OperacionNoValidaException`?
 - ¿Cuándo conviene una excepción comprobada en lugar de una no comprobada?
 - ¿Por qué validar el precio dentro de `actualizarPrecio()` y no solo en la clase de prueba?
+
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 24](capturas/ejercicio24.png)
 
 ---
 
@@ -465,6 +585,11 @@ Cuando se produzca una excepción, muestra el mensaje con `getMessage()`, la cau
 - ¿Qué información perderíamos si lanzásemos una nueva excepción sin conservar la causa?
 - ¿Por qué `ConfiguracionException` es comprobada?
 
+
+### Captura de ejecución
+
+![Ejecución del ejercicio 25](capturas/ejercicio25.png)
+
 ---
 
-*Enunciados: Francisco Javier González Brime, licencia CC BY-NC-ND.*
+
